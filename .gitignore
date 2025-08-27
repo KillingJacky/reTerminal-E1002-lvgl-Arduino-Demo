@@ -1,0 +1,5 @@
+.github/
+.kiro/
+.vscode/
+.DS_Store
+*.log
